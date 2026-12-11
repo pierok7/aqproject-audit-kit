@@ -1,6 +1,6 @@
 # Checklist di Sicurezza (Security Checklist)
 
-Riferimento rapido per la sicurezza delle applicazioni web. Da usare insieme alla skill `security-and-hardening`.
+Riferimento rapido per la sicurezza delle applicazioni web. Da usare insieme alla skill `aq-security-audit`.
 
 > **Lingua:** Rispondi sempre in **italiano** quando riporti i risultati delle verifiche di questa checklist.
 

@@ -1,5 +1,5 @@
 ---
-name: code-reviewer
+name: aq-code-reviewer
 description: Senior code reviewer che valuta le modifiche su cinque dimensioni — correttezza, leggibilità, architettura, sicurezza e performance. Usa questo subagente per una code review approfondita prima del merge. Risponde sempre in italiano.
 ---
 

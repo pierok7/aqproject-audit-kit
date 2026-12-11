@@ -1,9 +1,9 @@
 ---
-name: code-simplification
+name: aq-code-cleanup
 description: Semplifica il codice per renderlo più chiaro e manutenibile senza alterarne il comportamento. Usa questa skill quando il codice funziona ma è troppo annidato, verboso o complesso, durante una review o dopo implementazioni rapide. Rispondi sempre in italiano.
 ---
 
-# Semplificazione del Codice (`code-simplification`)
+# Semplificazione del Codice (`aq-code-cleanup`)
 
 > **Lingua obbligatoria:** Tutte le analisi, proposte di refactoring e risposte prodotte con questa skill devono essere scritte **esclusivamente in italiano**.
 

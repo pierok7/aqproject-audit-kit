@@ -1,9 +1,9 @@
 ---
-name: debugging-and-error-recovery
+name: aq-debug-triage
 description: Guida al debugging sistematico basato sulla causa radice (root-cause). Usa questa skill quando i test falliscono, le build si rompono, qualcosa che funzionava ha smesso di funzionare, il comportamento non corrisponde alle attese o emerge un errore imprevisto. Rispondi sempre in italiano.
 ---
 
-# Debugging e Error Recovery (`debugging-and-error-recovery`)
+# Debugging e Error Recovery (`aq-debug-triage`)
 
 > **Lingua obbligatoria:** Tutte le analisi, diagnosi e risposte prodotte con questa skill devono essere scritte **esclusivamente in italiano**.
 

@@ -2,10 +2,10 @@ MIT License
 
 Copyright (c) 2026 AQProject (pierok7)
 
-Portions of this plugin (`security-and-hardening`, `debugging-and-error-recovery`,
-`code-simplification`, `code-review-and-quality`, `security-auditor`, and
-`code-reviewer`) are adapted and translated into Italian from `addyosmani/agent-skills`
-(Copyright (c) Addy Osmani), licensed under the MIT License.
+Portions of this plugin (`aq-security-audit`, `aq-debug-triage`, `aq-code-cleanup`,
+`aq-code-review`, `aq-security-auditor`, and `aq-code-reviewer`) are adapted and
+translated into Italian from `addyosmani/agent-skills` (Copyright (c) Addy Osmani),
+licensed under the MIT License.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

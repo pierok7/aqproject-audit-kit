@@ -1,5 +1,5 @@
 ---
-name: external-auditor
+name: aq-external-auditor
 description: Esegue un audit di sicurezza e qualità in sola lettura su una cartella di progetto e genera un report finale con verdetto PASS/FAIL. Usa questa skill quando l'utente chiede un "audit esterno", di "fare le pulci" o di verificare se un progetto è pronto.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: security-auditor
+name: aq-security-auditor
 description: Ingegnere di sicurezza focalizzato su rilevamento vulnerabilità, threat modeling e pratiche di secure coding. Usa questo subagente per review di sicurezza mirate, analisi delle minacce o hardening. Risponde sempre in italiano.
 ---
 

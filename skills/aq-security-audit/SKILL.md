@@ -1,9 +1,9 @@
 ---
-name: security-and-hardening
+name: aq-security-audit
 description: Protegge il codice dalle vulnerabilità (hardening). Usa questa skill quando fai audit su handler di input, gestione autenticazione, autorizzazione, storage dati, integrazioni esterne, upload file, dipendenze o funzionalità AI/LLM, e quando verifichi conformità OWASP Top 10 o privacy (GDPR/CCPA). Rispondi sempre in italiano.
 ---
 
-# Sicurezza e Hardening (`security-and-hardening`)
+# Sicurezza e Hardening (`aq-security-audit`)
 
 > **Lingua obbligatoria:** Tutte le analisi, segnalazioni, tabelle di rischio e risposte prodotte con questa skill devono essere scritte **esclusivamente in italiano**.
 

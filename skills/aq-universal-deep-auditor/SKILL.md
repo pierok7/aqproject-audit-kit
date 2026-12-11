@@ -1,5 +1,5 @@
 ---
-name: universal-deep-auditor
+name: aq-universal-deep-auditor
 description: Auditor adattivo in sola lettura per qualsiasi progetto aperto in Antigravity. Scopre autonomamente documentazione, stack e punti di ingresso del progetto, inventaria ogni tasto/controllo e link, rileva refusi, codice morto, link errati o obsoleti e anomalie di invio (es. cc al posto del destinatario diretto), e usa Puppeteer MCP quando disponibile per la verifica dal vivo.
 ---
 

@@ -1,9 +1,9 @@
 ---
-name: code-review-and-quality
+name: aq-code-review
 description: Esegue una code review multi-asse (correttezza, leggibilità, architettura, sicurezza, performance). Usa questa skill prima del merge, dopo aver implementato una feature/bugfix, o quando devi valutare un diff, una PR o codice scritto da altri agenti. Rispondi sempre in italiano.
 ---
 
-# Code Review e Qualità (`code-review-and-quality`)
+# Code Review e Qualità (`aq-code-review`)
 
 > **Lingua obbligatoria:** Tutte le analisi, i feedback e i verdetti prodotti con questa skill devono essere scritti **esclusivamente in italiano**.
 
@@ -35,7 +35,7 @@ Code review multi-dimensionale con quality gate prima del merge. Ogni modifica v
 ### 4. Sicurezza
 - Input validati ai confini, query parametrizzate, autorizzazione verificata (anti-IDOR)?
 - Nessun segreto, token o PII esposto in codice, risposte o log?
-- *(Per review approfondite, applica la skill `security-and-hardening`.)*
+- *(Per review approfondite, applica la skill `aq-security-audit`.)*
 
 ### 5. Performance
 - Ci sono query N+1, loop ridondanti, caricamenti non paginati o chiamate bloccanti evitabili?
