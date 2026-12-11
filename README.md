@@ -20,6 +20,7 @@ Tutte le skill e i subagenti usano il prefisso `aq-` (nessun conflitto con altri
 
 ## Installazione
 
+### Antigravity CLI
 Da repository Git:
 ```bash
 agy plugin install https://github.com/pierok7/aqproject-audit-kit.git
@@ -28,6 +29,18 @@ agy plugin install https://github.com/pierok7/aqproject-audit-kit.git
 Da cartella locale:
 ```bash
 agy plugin install ./aqproject-audit-kit
+```
+
+### Claude Code / Altri Agenti (`npx skills`)
+Con plugin locale su Claude Code:
+```bash
+git clone https://github.com/pierok7/aqproject-audit-kit.git
+claude --plugin-dir ./aqproject-audit-kit
+```
+
+Oppure tramite `skills` CLI (compatibile con Claude Code, Cursor, Codex, ecc.):
+```bash
+npx skills add pierok7/aqproject-audit-kit
 ```
 
 ## Licenza e Attribuzione

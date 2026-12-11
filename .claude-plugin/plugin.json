@@ -1,0 +1,12 @@
+{
+  "name": "aqproject-audit-kit",
+  "version": "1.0.0",
+  "description": "Kit modulare di audit, sicurezza, debugging, code review e semplificazione codice in italiano.",
+  "author": {
+    "name": "AQProject (pierok7)"
+  },
+  "homepage": "https://github.com/pierok7/aqproject-audit-kit",
+  "repository": "https://github.com/pierok7/aqproject-audit-kit",
+  "license": "MIT",
+  "skills": "./skills"
+}
