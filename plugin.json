@@ -1,0 +1,12 @@
+{
+  "name": "aqproject-audit-kit",
+  "displayName": "AQProject Audit Kit",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "description": "Kit completo di audit, sicurezza, debugging, code review e semplificazione codice in italiano, attivabile on-demand.",
+  "suggestedPrompts": [
+    "Esegui un audit esterno di sicurezza e qualità su questo progetto",
+    "Analizza la sicurezza e l'hardening di questi endpoint e dipendenze",
+    "Fai una code review completa prima del merge e semplifica le parti complesse"
+  ]
+}
