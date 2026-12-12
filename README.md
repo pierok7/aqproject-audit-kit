@@ -7,6 +7,7 @@ Tutte le skill e i subagenti usano il prefisso `aq-` (nessun conflitto con altri
 ## Contenuto del Plugin
 
 ### Skill (`skills/`)
+- **`aq-super-audit`**: Orchestratore master per un **audit a tappeto** in sola lettura che seleziona e applica dinamicamente le skill e i subagenti necessari del kit (`aq-universal-deep-auditor`, `aq-security-audit`, `aq-code-review`, `aq-external-auditor` e, on-demand, `aq-debug-triage` / `aq-code-cleanup`), salvando un report unificato con verdetto `PASS`/`FAIL` sul Desktop (`Super_audit_<nomeprogetto>.md`).
 - **`aq-external-auditor`**: Audit di sicurezza e qualità in sola lettura con verdetto netto `PASS` / `FAIL` e report salvato sul Desktop nella cartella `Audit esterno` (`External_audit_<nomeprogetto>.md`).
 - **`aq-universal-deep-auditor`**: Auditor adattivo in sola lettura che mappa automaticamente documentazione, stack, controlli UI, link, refusi e codice morto, con supporto opzionale a Puppeteer MCP.
 - **`aq-security-audit`**: Threat modeling (STRIDE), hardening OWASP Top 10 (Web + LLM), gestione segreti, supply chain e privacy, corredata da `references/security-checklist.md`.
