@@ -1,6 +1,6 @@
 # AQProject Audit Kit (`aqproject-audit-kit`)
 
-Plugin modulare multi-agente (**Antigravity, Claude Code, Cursor, Codex** e altri agenti compatibili) pensato per essere attivato **on-demand** durante sessioni di audit, security review, debugging e code review, mantenendo **0 token** di consumo quando disattivato.
+Plugin modulare per **Antigravity** e **Claude Code** pensato per essere attivato **on-demand** durante sessioni di audit, security review, debugging e code review, mantenendo **0 token** di consumo quando disattivato.
 
 Tutte le skill e i subagenti usano il prefisso `aq-` (nessun conflitto con altri plugin installati) e sono configurati per operare e rispondere **in italiano**.
 
@@ -52,7 +52,7 @@ Il report include:
 5. **Inventario UI, Link & Flussi Critici** e **Piano d'Azione Prioritizzato**.
 
 ### Come Avviarlo
-Attiva il plugin `aqproject-audit-kit` nel tuo agente (Antigravity, Claude Code, Cursor, Codex, ecc.) e scrivi in chat:
+Attiva il plugin `aqproject-audit-kit` in **Antigravity** o **Claude Code** e scrivi in chat:
 ```text
 Avvia un super audit a tappeto su questo progetto con aq-super-audit
 ```
